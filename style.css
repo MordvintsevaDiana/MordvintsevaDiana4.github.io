@@ -1,0 +1,85 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Average style */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f0fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.purple-title {
+  color: #6a0dad;
+  border-bottom: 2px solid #bb86fc;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Navbar */
+.bg-dark-purple {
+  background-color: #4b0082;
+}
+
+/* Part 1: Three Boxes */
+.boxes {
+  display: flex;
+  gap: 10px;
+}
+.box {
+  flex: 1;
+  background-color: #bb86fc;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* Responsive for Task 1 */
+@media (max-width: 768px) {
+  .boxes {
+    flex-wrap: wrap;
+  }
+  .box {
+    flex: 1 1 48%;
+  }
+}
+@media (max-width: 576px) {
+  .boxes {
+    flex-direction: column;
+  }
+  .box {
+    flex: 1 1 100%;
+  }
+}
+
+/* Bootstrap Grid example */
+.grid-col {
+  background: #d8b4fe;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Cards */
+.project-card {
+  background: #ede7f6;
+  border: 2px solid #bb86fc;
+  border-radius: 12px;
+}
+.project-card .card-title {
+  color: #4b0082;
+}
+.sidebar-card {
+  background: #f3e5f5;
+  border: 2px solid #ab47bc;
+  border-radius: 12px;
+}
+
+/* Footer */
+.footer {
+  background: #4b0082;
+  color: white;
+}
